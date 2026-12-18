@@ -78,6 +78,5 @@ I value:
 ## Connect With Me
 
 - **GitHub:** [github.com/bilalhaider11](https://github.com/bilalhaider11)
-- **LinkedIn:** [linkedin.com/in/hafiz-bilal-haider](https://linkedin.com/in/hafiz-bilal-haider)
 - **Upwork:** [View my profile](https://www.upwork.com/freelancers/bilalhaidertech)
 
